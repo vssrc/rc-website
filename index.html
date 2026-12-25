@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rohan C - Home</title>
+  <meta name="description" content="Rohan Chikkam, MIT MFin '26">
+  <meta name="robots" content="noai, noimageai">
+  <meta name="tdm-reservation" content="1">
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <aside>
+    <img src="/photo.jpg" alt="Rohan Chikkam">
+    <div>
+      <h1>Rohan Chikkam</h1>
+      <p>MIT MFin ’26</p>
+      <p>Warwick BSc DM ’24</p>
+      <p>New York, NY</p>
+      <p class="contact">
+        <a data-to="rVnLvNmLtF2arlGajJHQvxGblhmOvRHbpFWb" role="link" tabindex="0">Email</a>
+        <a data-to="jJ3czZ3Lt92YuIWdoRXan9yL6MHc0RHa" role="link" tabindex="0">GitHub</a>
+        <a data-to="==gbhh2by1WYrtWaoN2Lul2Lt92Yu4WakV2aulGbuc3d39yL6MHc0RHa" role="link" tabindex="0">LinkedIn</a>
+      </p>
+    </div>
+  </aside>
+
+  <main>
+    <h2>Experience</h2>
+    <ul>
+      <li>
+        <div>
+          <h3>Analyst</h3>
+          <p><a href="https://www.bamfunds.com/">Balyasny Asset Management</a></p>
+          <p class="note">Multi-strategy hedge fund</p>
+        </div>
+        <p class="when">Feb 2026 – Present<span>New York, NY</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Research Assistant</h3>
+          <p><a href="https://sandbox.mit.edu/">MIT Sandbox</a></p>
+          <p class="note">Student startup fund</p>
+        </div>
+        <p class="when">Oct 2025 – Jan 2026<span>Cambridge, MA</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Summer Quantitative Researcher</h3>
+          <p><a href="https://www.bamfunds.com/">Balyasny Asset Management</a></p>
+          <p class="note">Multi-strategy hedge fund</p>
+        </div>
+        <p class="when">Jun – Aug 2025<span>New York, NY</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Research Assistant</h3>
+          <p><a href="https://impactclimate.mit.edu/">MIT MCSC</a> (<a href="https://mitsloan.mit.edu/sustainability-initiative/aggregate-confusion-project">Aggregate Confusion</a>)</p>
+          <p class="note">ESG ratings research</p>
+          <p class="note">Supervisor: Florian Berg</p>
+        </div>
+        <p class="when">Sep 2024 – May 2025<span>Cambridge, MA</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Summer Quant Strategist</h3>
+          <p><a href="https://www.goldmansachs.com/">Goldman Sachs</a></p>
+          <p class="note">Global investment bank</p>
+        </div>
+        <p class="when">Jun – Aug 2023<span>London, UK</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Consultant Intern</h3>
+          <p><a href="https://www.capgemini.com/">Capgemini</a></p>
+          <p class="note">Technology consultancy</p>
+        </div>
+        <p class="when">Jun – Aug 2022<span>Telford, UK</span></p>
+      </li>
+      <li>
+        <div>
+          <h3>Consultant Intern</h3>
+          <p><a href="https://www.withsecure.com/">F-Secure (now WithSecure)</a></p>
+          <p class="note">Cybersecurity firm</p>
+        </div>
+        <p class="when">Jun – Aug 2020<span>Basingstoke, UK</span></p>
+      </li>
+    </ul>
+  </main>
+
+<script>
+  // Contact links are stored reversed and base64-encoded to keep them from scrapers.
+  // The real address is only filled in when someone hovers, taps, tabs to or clicks one.
+  for (const link of document.querySelectorAll("[data-to]")) {
+    const reveal = () => { link.href = atob([...link.dataset.to].reverse().join("")); };
+    for (const type of ["pointerenter", "pointerdown", "focus", "click"]) {
+      link.addEventListener(type, reveal, { once: true });
+    }
+  }
+</script>
+
+</body>
+</html>

@@ -1,0 +1,57 @@
+/* Source Serif 4, SIL Open Font License */
+@font-face {
+  font-family: "Source Serif";
+  src: url(/serif.woff2) format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  max-width: 1000px;
+  margin: auto;
+  padding: 2rem 1.25rem 5rem;
+  color: #222;
+  background: #fff;
+  font: 17px/1.5 "Source Serif", Georgia, serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+a { color: #1a4b8c; text-decoration: none; cursor: pointer; }
+a:hover { text-decoration: underline; text-underline-offset: .18em; }
+
+/* Profile */
+aside {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  column-gap: 1.1rem;
+  align-items: center;
+  margin-bottom: 2.25rem;
+}
+aside img { display: block; width: 100%; }
+h1 { font-size: 1.45rem; font-weight: 600; line-height: 1.2; }
+aside p { font-size: .95rem; }
+.contact { display: flex; gap: 1rem; }
+
+/* Experience */
+h2 { margin-bottom: 1rem; padding-bottom: .35rem; border-bottom: 1px solid #bbb; font-size: 1.3rem; font-weight: 600; }
+ul { list-style: none; }
+li { margin-bottom: 1.15rem; }
+h3 { font-size: 1.02rem; font-weight: 600; }
+.note, .when { color: #666; font-size: .93rem; }
+
+@media (max-width: 759px) {
+  .when span::before { content: ", "; }
+}
+
+@media (min-width: 760px) {
+  body { display: grid; grid-template-columns: 190px 1fr; column-gap: 3.5rem; padding-top: 4rem; }
+  aside { display: block; margin: 0; }
+  aside img { margin-bottom: 1rem; }
+  h1 { margin-bottom: .4rem; }
+  .contact { display: grid; gap: 0; justify-items: start; margin-top: .9rem; }
+  li { display: grid; grid-template-columns: 1fr auto; column-gap: 1.5rem; }
+  .when { text-align: right; }
+  .when span { display: block; }
+}
